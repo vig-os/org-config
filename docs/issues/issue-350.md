@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-10-26T08:56:17Z
-updated: 2026-11-28T11:46:03Z
+updated: 2026-11-29T11:57:17Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/350
-comments: 48
+comments: 49
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-11-29T09:58:01.087Z
+synced: 2026-11-30T11:13:43.951Z
 ---
 
 # [Issue 350]: [Drift: remove org_variable[name="CI_RUNNER_LARGE"]](https://github.com/vig-os/org-config/issues/350)
@@ -23,7 +23,7 @@ synced: 2026-11-29T09:58:01.087Z
 
 - **Organization:** `vig-os`
 - **Change type:** `delete`
-- **Last observed:** 2026-11-28 11:45 UTC
+- **Last observed:** 2026-11-29 11:57 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -422,4 +422,12 @@ Drift still present as of 2026-11-27 12:21 UTC. Refreshed the report above.
 _Posted on November 28, 2026 at 11:46 AM_
 
 Drift still present as of 2026-11-28 11:45 UTC. Refreshed the report above.
+
+---
+
+# [Comment #49]() by [vig-os-org-config[bot]]()
+
+_Posted on November 29, 2026 at 11:57 AM_
+
+Drift still present as of 2026-11-29 11:57 UTC. Refreshed the report above.
 
