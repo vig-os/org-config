@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-11-23T12:42:11Z
-updated: 2026-12-06T11:55:20Z
+updated: 2026-12-07T17:14:25Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/360
-comments: 18
+comments: 22
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-07T11:06:46.035Z
+synced: 2026-12-08T12:55:21.052Z
 ---
 
 # [Issue 360]: [Drift: remove repo_variable[name="CACHIX_CACHE", repository=stepv]](https://github.com/vig-os/org-config/issues/360)
@@ -23,7 +23,7 @@ synced: 2026-12-07T11:06:46.035Z
 
 - **Organization:** `vig-os`
 - **Change type:** `delete`
-- **Last observed:** 2026-12-06 11:55 UTC
+- **Last observed:** 2026-12-07 17:14 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -180,4 +180,36 @@ Drift still present as of 2026-12-05 11:58 UTC. Refreshed the report above.
 _Posted on December 6, 2026 at 11:55 AM_
 
 Drift still present as of 2026-12-06 11:55 UTC. Refreshed the report above.
+
+---
+
+# [Comment #19]() by [vig-os-org-config[bot]]()
+
+_Posted on December 7, 2026 at 01:27 PM_
+
+Drift still present as of 2026-12-07 13:27 UTC. Refreshed the report above.
+
+---
+
+# [Comment #20]() by [vig-os-org-config[bot]]()
+
+_Posted on December 7, 2026 at 05:13 PM_
+
+Drift still present as of 2026-12-07 17:13 UTC. Refreshed the report above.
+
+---
+
+# [Comment #21]() by [vig-os-org-config[bot]]()
+
+_Posted on December 7, 2026 at 05:13 PM_
+
+Drift still present as of 2026-12-07 17:13 UTC. Refreshed the report above.
+
+---
+
+# [Comment #22]() by [vig-os-org-config[bot]]()
+
+_Posted on December 7, 2026 at 05:14 PM_
+
+Drift still present as of 2026-12-07 17:14 UTC. Refreshed the report above.
 
