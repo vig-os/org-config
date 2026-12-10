@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-10-13T10:37:02Z
-updated: 2026-12-08T14:27:06Z
+updated: 2026-12-09T16:45:18Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/342
-comments: 79
+comments: 80
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-09T14:25:20.951Z
+synced: 2026-12-10T16:30:39.250Z
 ---
 
 # [Issue 342]: [Drift: remove repository[name="ksb-ci-smoke"]](https://github.com/vig-os/org-config/issues/342)
@@ -23,7 +23,7 @@ synced: 2026-12-09T14:25:20.951Z
 
 - **Organization:** `vig-os`
 - **Change type:** `delete`
-- **Last observed:** 2026-12-08 14:26 UTC
+- **Last observed:** 2026-12-09 16:45 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -708,4 +708,12 @@ Drift still present as of 2026-12-07 17:14 UTC. Refreshed the report above.
 _Posted on December 8, 2026 at 02:27 PM_
 
 Drift still present as of 2026-12-08 14:26 UTC. Refreshed the report above.
+
+---
+
+# [Comment #80]() by [vig-os-org-config[bot]]()
+
+_Posted on December 9, 2026 at 04:45 PM_
+
+Drift still present as of 2026-12-09 16:45 UTC. Refreshed the report above.
 
