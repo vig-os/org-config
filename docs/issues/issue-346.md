@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-10-13T10:37:05Z
-updated: 2026-12-10T18:12:05Z
+updated: 2026-12-11T19:35:00Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/346
-comments: 57
+comments: 58
 labels: drift, critical, unmanaged-control
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-11T17:46:06.515Z
+synced: 2026-12-12T16:38:33.170Z
 ---
 
 # [Issue 346]: [Unmanaged control drift: Fork-PR workflow approval required org-wide](https://github.com/vig-os/org-config/issues/346)
@@ -23,7 +23,7 @@ synced: 2026-12-11T17:46:06.515Z
 
 - **Organization:** `vig-os`
 - **Change type:** `assert-failed`
-- **Last observed:** 2026-12-10 18:11 UTC
+- **Last observed:** 2026-12-11 19:34 UTC
 
 The live GitHub control diverges from the value asserted for it in `unmanaged-controls.toml`. Otterdog has no schema field for this control, so it appears in no plan diff — the assertion table is its only declaration. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -498,4 +498,12 @@ Drift still present as of 2026-12-09 16:45 UTC. Refreshed the report above.
 _Posted on December 10, 2026 at 06:12 PM_
 
 Drift still present as of 2026-12-10 18:11 UTC. Refreshed the report above.
+
+---
+
+# [Comment #58]() by [vig-os-org-config[bot]]()
+
+_Posted on December 11, 2026 at 07:35 PM_
+
+Drift still present as of 2026-12-11 19:34 UTC. Refreshed the report above.
 
