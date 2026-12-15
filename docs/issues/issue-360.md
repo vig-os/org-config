@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-11-23T12:42:11Z
-updated: 2026-12-13T17:44:29Z
+updated: 2026-12-14T22:55:45Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/360
-comments: 28
+comments: 32
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-14T16:59:01.656Z
+synced: 2026-12-15T21:19:34.103Z
 ---
 
 # [Issue 360]: [Drift: remove repo_variable[name="CACHIX_CACHE", repository=stepv]](https://github.com/vig-os/org-config/issues/360)
@@ -23,7 +23,7 @@ synced: 2026-12-14T16:59:01.656Z
 
 - **Organization:** `vig-os`
 - **Change type:** `delete`
-- **Last observed:** 2026-12-13 17:44 UTC
+- **Last observed:** 2026-12-14 22:55 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -260,4 +260,36 @@ Drift still present as of 2026-12-12 18:14 UTC. Refreshed the report above.
 _Posted on December 13, 2026 at 05:44 PM_
 
 Drift still present as of 2026-12-13 17:44 UTC. Refreshed the report above.
+
+---
+
+# [Comment #29]() by [vig-os-org-config[bot]]()
+
+_Posted on December 14, 2026 at 07:16 PM_
+
+Drift still present as of 2026-12-14 19:16 UTC. Refreshed the report above.
+
+---
+
+# [Comment #30]() by [vig-os-org-config[bot]]()
+
+_Posted on December 14, 2026 at 10:55 PM_
+
+Drift still present as of 2026-12-14 22:54 UTC. Refreshed the report above.
+
+---
+
+# [Comment #31]() by [vig-os-org-config[bot]]()
+
+_Posted on December 14, 2026 at 10:55 PM_
+
+Drift still present as of 2026-12-14 22:55 UTC. Refreshed the report above.
+
+---
+
+# [Comment #32]() by [vig-os-org-config[bot]]()
+
+_Posted on December 14, 2026 at 10:55 PM_
+
+Drift still present as of 2026-12-14 22:55 UTC. Refreshed the report above.
 
