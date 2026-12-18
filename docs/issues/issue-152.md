@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-08-11T11:29:21Z
-updated: 2026-12-11T00:06:40Z
+updated: 2026-12-17T23:00:20Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/org-config/issues/152
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-11T17:46:09.003Z
+synced: 2026-12-18T07:52:19.750Z
 ---
 
 # [Issue 152]: [Dependency Dashboard](https://github.com/vig-os/org-config/issues/152)
@@ -146,7 +146,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
 
  - `pytest ==9.1.1` → [Updates: `==9.2.0`]
  - `pytest-cov ==7.1.0`
- - `ruff ==0.16.10` → [Updates: `==0.17.7`]
+ - `ruff ==0.16.10` → [Updates: `==0.17.8`]
 
 </details>
 
