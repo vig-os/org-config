@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-11-23T12:42:11Z
-updated: 2026-12-17T09:51:38Z
+updated: 2026-12-18T09:37:33Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/360
-comments: 35
+comments: 36
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-18T07:52:14.409Z
+synced: 2026-12-19T07:33:49.772Z
 ---
 
 # [Issue 360]: [Drift: remove repo_variable[name="CACHIX_CACHE", repository=stepv]](https://github.com/vig-os/org-config/issues/360)
@@ -23,7 +23,7 @@ synced: 2026-12-18T07:52:14.409Z
 
 - **Organization:** `vig-os`
 - **Change type:** `delete`
-- **Last observed:** 2026-12-17 09:51 UTC
+- **Last observed:** 2026-12-18 09:37 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -316,4 +316,12 @@ Drift still present as of 2026-12-16 14:24 UTC. Refreshed the report above.
 _Posted on December 17, 2026 at 09:51 AM_
 
 Drift still present as of 2026-12-17 09:51 UTC. Refreshed the report above.
+
+---
+
+# [Comment #36]() by [vig-os-org-config[bot]]()
+
+_Posted on December 18, 2026 at 09:37 AM_
+
+Drift still present as of 2026-12-18 09:37 UTC. Refreshed the report above.
 
