@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-12-14T22:54:59Z
-updated: 2026-12-18T09:37:26Z
+updated: 2026-12-19T09:14:07Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/366
-comments: 6
+comments: 7
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-19T07:33:49.284Z
+synced: 2026-12-20T07:43:31.874Z
 ---
 
 # [Issue 366]: [Drift: repository[name="qx"]](https://github.com/vig-os/org-config/issues/366)
@@ -23,7 +23,7 @@ synced: 2026-12-19T07:33:49.284Z
 
 - **Organization:** `vig-os`
 - **Change type:** `change`
-- **Last observed:** 2026-12-18 09:37 UTC
+- **Last observed:** 2026-12-19 09:14 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -83,4 +83,12 @@ Drift still present as of 2026-12-17 09:51 UTC. Refreshed the report above.
 _Posted on December 18, 2026 at 09:37 AM_
 
 Drift still present as of 2026-12-18 09:37 UTC. Refreshed the report above.
+
+---
+
+# [Comment #7]() by [vig-os-org-config[bot]]()
+
+_Posted on December 19, 2026 at 09:14 AM_
+
+Drift still present as of 2026-12-19 09:14 UTC. Refreshed the report above.
 
