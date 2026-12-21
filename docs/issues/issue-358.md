@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-11-15T10:54:22Z
-updated: 2026-12-19T09:14:09Z
+updated: 2026-12-20T09:23:45Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/358
-comments: 48
+comments: 49
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-20T07:43:32.988Z
+synced: 2026-12-21T08:32:37.056Z
 ---
 
 # [Issue 358]: [Drift: repository[name="tessera"]](https://github.com/vig-os/org-config/issues/358)
@@ -23,7 +23,7 @@ synced: 2026-12-20T07:43:32.988Z
 
 - **Organization:** `vig-os`
 - **Change type:** `change`
-- **Last observed:** 2026-12-19 09:14 UTC
+- **Last observed:** 2026-12-20 09:23 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -420,4 +420,12 @@ Drift still present as of 2026-12-18 09:37 UTC. Refreshed the report above.
 _Posted on December 19, 2026 at 09:14 AM_
 
 Drift still present as of 2026-12-19 09:14 UTC. Refreshed the report above.
+
+---
+
+# [Comment #49]() by [vig-os-org-config[bot]]()
+
+_Posted on December 20, 2026 at 09:23 AM_
+
+Drift still present as of 2026-12-20 09:23 UTC. Refreshed the report above.
 
