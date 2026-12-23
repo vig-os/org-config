@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-12-14T22:55:00Z
-updated: 2026-12-21T13:13:55Z
+updated: 2026-12-22T10:14:52Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/367
-comments: 12
+comments: 13
 labels: drift, critical
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-22T08:35:04.554Z
+synced: 2026-12-23T08:26:59.289Z
 ---
 
 # [Issue 367]: [Drift: repository[name="nvd-mirror"]](https://github.com/vig-os/org-config/issues/367)
@@ -23,7 +23,7 @@ synced: 2026-12-22T08:35:04.554Z
 
 - **Organization:** `vig-os`
 - **Change type:** `change`
-- **Last observed:** 2026-12-21 13:13 UTC
+- **Last observed:** 2026-12-22 10:14 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -131,4 +131,12 @@ Drift still present as of 2026-12-21 13:13 UTC. Refreshed the report above.
 _Posted on December 21, 2026 at 01:13 PM_
 
 Drift still present as of 2026-12-21 13:13 UTC. Refreshed the report above.
+
+---
+
+# [Comment #13]() by [vig-os-org-config[bot]]()
+
+_Posted on December 22, 2026 at 10:14 AM_
+
+Drift still present as of 2026-12-22 10:14 UTC. Refreshed the report above.
 
