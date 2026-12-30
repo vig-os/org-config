@@ -2,18 +2,18 @@
 type: issue
 state: open
 created: 2026-10-13T10:37:04Z
-updated: 2026-12-28T11:31:09Z
+updated: 2026-12-29T10:59:17Z
 author: vig-os-org-config[bot]
 author_url: https://github.com/vig-os-org-config[bot]
 url: https://github.com/vig-os/org-config/issues/345
-comments: 75
+comments: 76
 labels: drift, critical, inventory
 assignees: none
 milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-29T09:13:38.828Z
+synced: 2026-12-30T09:04:08.826Z
 ---
 
 # [Issue 345]: [Undeclared repository: ksb-ci-smoke](https://github.com/vig-os/org-config/issues/345)
@@ -23,7 +23,7 @@ synced: 2026-12-29T09:13:38.828Z
 
 - **Organization:** `vig-os`
 - **Change type:** `undeclared`
-- **Last observed:** 2026-12-28 11:30 UTC
+- **Last observed:** 2026-12-29 10:59 UTC
 
 The live GitHub state diverges from the committed Otterdog config. This is **issue-only** (ADR-0002): nothing is auto-reverted — a human decides whether to revert the change or adopt it into config, then closes this issue (it also closes automatically once the divergence is resolved).
 
@@ -637,4 +637,12 @@ Drift still present as of 2026-12-27 10:17 UTC. Refreshed the report above.
 _Posted on December 28, 2026 at 11:31 AM_
 
 Drift still present as of 2026-12-28 11:30 UTC. Refreshed the report above.
+
+---
+
+# [Comment #76]() by [vig-os-org-config[bot]]()
+
+_Posted on December 29, 2026 at 10:59 AM_
+
+Drift still present as of 2026-12-29 10:59 UTC. Refreshed the report above.
 
